@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm Caty! 👋
 
-<!--
-**Ioana-caty/Ioana-caty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student with a passion for **low-level systems** and **efficient application development**. I'm building a strong foundation in C/C++ and Python while exploring everything from memory management to modern architectures.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Current Focus
+
+- 🛠️ Building a portfolio with diverse, well-documented projects
+- 📚 Deepening knowledge in systems programming and memory-safe design
+- 🎯 Exploring the intersection between low-level efficiency and high-level abstractions
+
+---
+
+## 📫 Let's Connect!
+**Email:** [caramidaioana28@gmail.com](mailto:caramidaioana28@gmail.com)
+
+*"Consistency is key, and I'm here to build something great, one commit at a time."*
